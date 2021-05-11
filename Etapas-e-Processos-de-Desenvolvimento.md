@@ -38,7 +38,7 @@ A codificação é o desenvolvimento propriamente dito. Aqui é onde o programad
 
 # Testes
 
-![](https://pt.slideshare.net/MMSequeira/testes-de-software-4205359)
+![](https://image.slidesharecdn.com/2010-05-20b-testesdesoftware-100521133936-phpapp01/95/eng-do-software-10-testes-de-software-10-728.jpg?cb=1326087096)
 
 A etapa de testes é importante para verificar a existência de falhas ou se o sistema está se comportando dentro dos princípios do projeto.
 
