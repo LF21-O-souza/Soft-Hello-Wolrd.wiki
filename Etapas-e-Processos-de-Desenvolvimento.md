@@ -9,7 +9,7 @@ O projeto é a parte mais importante do sistema. Nele é definido o que, como, q
 
 Um processo de desenvolvimento de software pode ser visto como um conjunto de atividades organizadas, usadas para definir, desenvolver, testar e manter um software. A seguir, alguns objetivos do processo de desenvolvimento:
 
-* Definição das atividades a serem executadas;
-Quando determinada atividade deve ser executada;
-Pessoa ou grupo a executar tais atividades;
-Padronização no processo de desenvolvimento.
+> Definição das atividades a serem executadas;
+> Quando determinada atividade deve ser executada;
+> Pessoa ou grupo a executar tais atividades;
+> Padronização no processo de desenvolvimento.
