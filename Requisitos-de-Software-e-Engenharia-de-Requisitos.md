@@ -3,6 +3,7 @@
 ### Especificação dos Requisitos Software 
  O SRS é um documento que foi criado pelo sistema analista depois que os requisitos são recolhidos a partir de várias partes interessadas. SRS define a forma como o software irá interagir com o hardware, interfaces externas, a velocidade de operação,manutenibilidade, velocidade de recuperação após falhas, segurança.
 ### Processo elicitação requisito
+Processo elicitação requisito pode ser representado usando o folloiwng diagrama:
 ![Processo elicitação requisito](https://www.tutorialspoint.com/pg/software_engineering/images/requirement_elicitation_process.png)
 
 * Coleta de requisitos - os programadores discutir com o cliente e os usuários finais e conhecer suas expectativas através do software.
