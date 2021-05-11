@@ -23,7 +23,7 @@ Nesta fase é que deve ser considerado, como o sistema funcionará internamente,
 ![](https://miro.medium.com/max/1558/1*DFMlkXjXesyf6P2iSddEyA.png)
 
 Esta etapa, também chamada de especificação de requisitos, é onde os desenvolvedores fazem um estudo detalhado dos dados levantados na atividade anterior. De onde são construídos modelos a fim de representar o sistema de software a ser desenvolvido. O interesse nessa atividade é criar uma estratégia de solução, sem se preocupar como essa estratégia será realizada, ou seja, utilizar as necessidades dos clientes, depois de compreendido o problema, para resolução do problema solicitado. Assim é necessário definir o que o sistema deve fazer, antes de definir como o sistema irá fazer. O que acontece com freqüência, é quando as equipes de desenvolvimento partem para a solução do problema do software, sem antes ter definido completamente o problema em questão. Nesta fase deve-se então realizar a validação e verificação dos modelos construídos, antes de partir para solução do problema.
-***
+
 
 * Validação: tem por objetivo, assegurar que o sistema de software está atendendo às reais necessidades do cliente;
 * Verificação: verifica se os modelos construídos na análise estão em conformidade com os requisitos do cliente.
