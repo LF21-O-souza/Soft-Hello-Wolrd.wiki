@@ -44,11 +44,11 @@ A etapa de testes é importante para verificar a existência de falhas ou se o s
 
 A realização de testes não deve ser feita de qualquer maneira ou por qualquer pessoa. Para obter um bom resultado, o ideal é estabelecer procedimentos para testes, que deverá incluir:
 
-*O que deve ser testado;
-*Qual dado deverá ser inserido;
-*Qual o perfil da pessoa que irá testar: amador, experiente, usuário, etc;
-*Se o procedimento deverá ser repetido com variações de dados;
-*Entre outros.
+* O que deve ser testado;
+* Qual dado deverá ser inserido;
+* Qual o perfil da pessoa que irá testar: amador, experiente, usuário, etc;
+* Se o procedimento deverá ser repetido com variações de dados;
+* Entre outros.
 
 O relatório de testes deverá constar como e quando os testes foram feitos, bem como se o resultado foi satisfatório ou não.
 
