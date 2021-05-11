@@ -28,6 +28,8 @@ Esta etapa, também chamada de especificação de requisitos, é onde os desenvo
 * Validação: tem por objetivo, assegurar que o sistema de software está atendendo às reais necessidades do cliente;
 * Verificação: verifica se os modelos construídos na análise estão em conformidade com os requisitos do cliente.
 
+
+
 # Codificação
 
 ![](https://image.freepik.com/fotos-gratis/codigo-de-programacao-resumo-da-tela-do-desenvolvedor-de-software-desenvolvimento-de-codigo-de-computador_43284-65.jpg)
