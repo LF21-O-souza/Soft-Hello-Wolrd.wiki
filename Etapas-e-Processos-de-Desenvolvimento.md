@@ -54,7 +54,7 @@ O relatório de testes deverá constar como e quando os testes foram feitos, bem
 
 # Implantação e treinamento
 
-![](http://www.linhadecodigo.com.br/artigo/2108/evolucao-da-metodologia-do-desenvolvimento-de-sistemas.aspx)
+![](http://www.linhadecodigo.com.br/artigos/img_artigos/JulianaPradoUchoa/EvolucaoMetodologias/image003.jpg)
 
 Se aprovado nos testes, o sistema deverá ser implantado, isto é, colocar em produção. Em muitos casos a implantação é a etapa mais dolorosa do processo de desenvolvimento de sistemas, já que implicam movimentar pessoas, hardwares, softwares e muitas vezes com a empresa em pleno funcionamento.
 
@@ -64,7 +64,7 @@ Paralelamente, temos também a etapa de treinamento que consiste em apresentar a
 
 # Manutenção
 
-![](https://leandromtr.com/tipos-de-manutencao-de-software/)
+![](http://www.leandromtr.com/wp-content/uploads/2019/05/img-tipos-de-manutencao-de-software.png)
 
 A última etapa do processo de desenvolvimento de sistemas é a manutenção. Ela inicia logo após a implantação e não terá fim, ou seja, existirá enquanto o sistema existir.
 
