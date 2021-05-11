@@ -1,3 +1,4 @@
 <h1>Definição:</h1>
-As etapas do processo de engenharia de software incluem análise de requisitos, especificação funcional, desenvolvimento de arquitetura de software, design e implementação de software, também conhecido como codificação.
+O desenvolvimento de sistemas é um processo que ocorre em várias etapas, como projeto ou análise, codificação, testes, implantação, treinamento e manutenção. A definição das etapas pode variar de caso para caso, mas de uma forma geral o processo de desenvolvimento está relacionado às seguintes etapas:
 <p></p>
+<h2>Projeto ou Análise</h2>
