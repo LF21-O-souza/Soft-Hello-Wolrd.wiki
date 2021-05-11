@@ -1,0 +1,1 @@
+Modelos de Processo de Softwares é uma representação abstrata de um processo de software. Cada modelo representa um processo a partir de uma perspectiva particular. Não são descrições definitivas de processo de software, mas sim abstrações úteis, que podem ser usadas para explicar diferentes abordagens de desenvolvimento de software.
