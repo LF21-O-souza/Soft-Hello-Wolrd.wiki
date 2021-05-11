@@ -31,3 +31,5 @@ Esta etapa, também chamada de especificação de requisitos, é onde os desenvo
 # Codificação
 
 ![](https://image.freepik.com/fotos-gratis/codigo-de-programacao-resumo-da-tela-do-desenvolvedor-de-software-desenvolvimento-de-codigo-de-computador_43284-65.jpg)
+
+A codificação é o desenvolvimento propriamente dito. Aqui é onde o programador escreve e desenvolve a lógica do programa e escreve centenas de linhas de códigos que interligarão o sistema com os bancos de dados e outros dispositivos a fim de produzir o resultado que foi especificado no projeto. A codificação é uma atividade subordinada no projeto.
