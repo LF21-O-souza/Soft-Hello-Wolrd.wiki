@@ -35,3 +35,37 @@ Esta etapa, também chamada de especificação de requisitos, é onde os desenvo
 ![](https://image.freepik.com/fotos-gratis/codigo-de-programacao-resumo-da-tela-do-desenvolvedor-de-software-desenvolvimento-de-codigo-de-computador_43284-65.jpg)
 
 A codificação é o desenvolvimento propriamente dito. Aqui é onde o programador escreve e desenvolve a lógica do programa e escreve centenas de linhas de códigos que interligarão o sistema com os bancos de dados e outros dispositivos a fim de produzir o resultado que foi especificado no projeto. A codificação é uma atividade subordinada no projeto. A etapa de codificação traduz a representação do projeto detalhado em termos de uma linguagem de programação. Normalmente são utilizadas linguagens de alto nível, que podem então ser automaticamente traduzidas para a linguagem de máquina pelo processo de compilação. 
+
+# Testes
+
+![](https://pt.slideshare.net/MMSequeira/testes-de-software-4205359)
+
+A etapa de testes é importante para verificar a existência de falhas ou se o sistema está se comportando dentro dos princípios do projeto.
+
+A realização de testes não deve ser feita de qualquer maneira ou por qualquer pessoa. Para obter um bom resultado, o ideal é estabelecer procedimentos para testes, que deverá incluir:
+
+*O que deve ser testado;
+*Qual dado deverá ser inserido;
+*Qual o perfil da pessoa que irá testar: amador, experiente, usuário, etc;
+*Se o procedimento deverá ser repetido com variações de dados;
+*Entre outros.
+
+O relatório de testes deverá constar como e quando os testes foram feitos, bem como se o resultado foi satisfatório ou não.
+
+# Implantação e treinamento
+
+![](http://www.linhadecodigo.com.br/artigo/2108/evolucao-da-metodologia-do-desenvolvimento-de-sistemas.aspx)
+
+Se aprovado nos testes, o sistema deverá ser implantado, isto é, colocar em produção. Em muitos casos a implantação é a etapa mais dolorosa do processo de desenvolvimento de sistemas, já que implicam movimentar pessoas, hardwares, softwares e muitas vezes com a empresa em pleno funcionamento.
+
+Dependendo do tipo e tamanho do sistema é necessário determinar momentos estratégicos para a implantação a fim de provocar menos impacto nos procedimentos da empresa.
+
+Paralelamente, temos também a etapa de treinamento que consiste em apresentar aos usuários o novo sistema e auxiliá-los nos procedimentos que cada um deverá realizar.
+
+# Manutenção
+
+![](https://leandromtr.com/tipos-de-manutencao-de-software/)
+
+A última etapa do processo de desenvolvimento de sistemas é a manutenção. Ela inicia logo após a implantação e não terá fim, ou seja, existirá enquanto o sistema existir.
+
+A manutenção é uma etapa de muitas controvérsias, por isto é importante existir um documento que regulamente o que é manutenção, quais as responsabilidades de clientes, usuários e desenvolvedores, bem como os custos envolvidos nessas atividades
