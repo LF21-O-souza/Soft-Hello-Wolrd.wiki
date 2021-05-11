@@ -7,9 +7,9 @@ O desenvolvimento de sistemas é um processo que ocorre em várias etapas, como 
 
 O projeto é a parte mais importante do sistema. Nele é definido o que, como, quando e porque será feito. No projeto são realizados diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema. Diversas metodologias ou paradigmas de projeto podem ser usados, atualmente o paradigma mais adequado e mais usado é provavelmente a Análise Orientada a Objetos.
 
-Um processo de desenvolvimento de software pode ser visto como um conjunto de atividades organizadas, usadas para definir, desenvolver, testar e manter um software. A seguir, alguns objetivos do processo de desenvolvimento:
+Um processo de desenvolvimento de software pode ser visto como um conjunto de atividades organizadas, usadas para definir, desenvolver, testar e manter um software. A seguir, alguns dos objetivos principais em um processo de desenvolvimento:
 
-> Definição das atividades a serem executadas;
-> Quando determinada atividade deve ser executada;
-> Pessoa ou grupo a executar tais atividades;
-> Padronização no processo de desenvolvimento.
+1. Definição das atividades a serem executadas;
+2. Quando determinada atividade deve ser executada;
+3. Pessoa ou grupo a executar tais atividades;
+4. Padronização no processo de desenvolvimento.
