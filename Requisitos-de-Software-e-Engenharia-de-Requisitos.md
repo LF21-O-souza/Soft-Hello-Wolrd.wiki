@@ -2,12 +2,12 @@
  Os requisitos de software são descrição dos recursos e funcionalidades do sistema alvo. Requisitos transmitir as expectativas dos usuários do produto de software. Os requisitos podem ser evidentes ou escondidas, conhecidas ou desconhecidas, esperado ou inesperado do cliente do ponto de vista.
 ### Especificação dos Requisitos Software 
  O SRS é um documento que foi criado pelo sistema analista depois que os requisitos são recolhidos a partir de várias partes interessadas. SRS define a forma como o software irá interagir com o hardware, interfaces externas, a velocidade de operação,manutenibilidade, velocidade de recuperação após falhas, segurança.                                   
-****SRS deve vir para cima com as seguintes características: ****                                                                      
-*Os requisitos são expressos em linguagem natural.                                                                                                                                 
-*Requisitos técnicos são expressos em linguagem estruturada, que é usado dentro da organização.                                
-*Descrição do projeto deve ser escrito no Pseudo-código.                                                                                                 
-*Formato dos formulários e GUI impressões de tela.                                                         
-*Condicional e notações matemáticas DFDs etc.
+****SRS deve vir para cima com as seguintes características:****                                               
+* Os requisitos são expressos em linguagem natural.                                                                                                                                 
+* Requisitos técnicos são expressos em linguagem estruturada, que é usado dentro da organização.                                
+* Descrição do projeto deve ser escrito no Pseudo-código.                                                                                                 
+* Formato dos formulários e GUI impressões de tela.                                                         
+* Condicional e notações matemáticas DFDs etc.
 ### Processo elicitação requisito
 Processo elicitação requisito pode ser representado usando o folloiwng diagrama:
 ![Processo elicitação requisito](https://www.tutorialspoint.com/pg/software_engineering/images/requirement_elicitation_process.png)
