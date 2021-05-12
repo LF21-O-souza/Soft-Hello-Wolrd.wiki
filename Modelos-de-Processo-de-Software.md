@@ -12,9 +12,9 @@ As fases do modelo em cascata são executadas em sequência, ou seja, uma fase s
 
 O modelo em cascata possui três problemas que devem levados em consideração e que são mostrados abaixo de acordo com Oliveira (2013):
 
-• Projetos reais raramente seguem a estrutura de fluxos em sequência ordenados como no modelo em cascata. E por não possuir muita flexibilidade as modificações podem causar confusão à medida que a equipe do projeto prossegue;
-• O cliente sente um pouco de dificuldade de estabelecer todos os requisitos no início do projeto como o modelo em casca exige;
-• O cliente precisa ter paciência, pois uma versão executável fica disponível quase no final do desenvolvimento do projeto. Os erros podem ser desastrosos se não forem detectados até a entrega desse executável.
+* Projetos reais raramente seguem a estrutura de fluxos em sequência ordenados como no modelo em cascata. E por não possuir muita flexibilidade as modificações podem causar confusão à medida que a equipe do projeto prossegue;
+* O cliente sente um pouco de dificuldade de estabelecer todos os requisitos no início do projeto como o modelo em casca exige;
+* O cliente precisa ter paciência, pois uma versão executável fica disponível quase no final do desenvolvimento do projeto. Os erros podem ser desastrosos se não forem detectados até a entrega desse executável.
 
 ### Modelo de Desenvolvimento Evolucionário
 
@@ -22,8 +22,8 @@ O modelo de desenvolvimento evolucionário representa o desenvolvimento do softw
 
 Esse modelo possui algumas vantagens de acordo com Oliveira (2013):
 
-• O executável final pode ser mostrado antes do término do projeto para o cliente;
-• Neste modelo há uma melhor comunicação entre os desenvolvedores e usuários para melhor tratamento de erros;
+* O executável final pode ser mostrado antes do término do projeto para o cliente;
+* Neste modelo há uma melhor comunicação entre os desenvolvedores e usuários para melhor tratamento de erros;
 
 ### Modelo Espiral
 
@@ -34,9 +34,9 @@ O modelo em espiral procura sempre dar as bases para que todos os requisitos do 
 
 De acordo com Oliveira (2013), o modelo em espiral foi desenvolvido para resolver os seguintes problemas:
 
-• Atender a realidade dos projetos. Atender uma sequência mais real que o projeto segue, pois nem todo projeto segue o fluxo sequencial que o modelo em cascata propõe;
-• Atender à necessidade que o cliente não tem noção no início do projeto de todos os requisitos para o desenvolvimento do mesmo. Esse modelo em espiral atende a flexibilidade de receber novos requisitos do cliente com o passar do tempo;
-• Atender à necessidade do cliente de ver um protótipo de uma versão executável do software, mesmo que essa não esteja funcionando completamente.
+* Atender a realidade dos projetos. Atender uma sequência mais real que o projeto segue, pois nem todo projeto segue o fluxo sequencial que o modelo em cascata propõe;
+* Atender à necessidade que o cliente não tem noção no início do projeto de todos os requisitos para o desenvolvimento do mesmo. Esse modelo em espiral atende a flexibilidade de receber novos requisitos do cliente com o passar do tempo;
+* Atender à necessidade do cliente de ver um protótipo de uma versão executável do software, mesmo que essa não esteja funcionando completamente.
 
 ### Modelo Incremental
 
@@ -59,10 +59,10 @@ Pelo fato de tanto os clientes quanto os engenheiros terem um bom conhecimento d
 
 O modelo de desenvolvimento orientado a reuso é usado no desenvolvimento de projeto para incorporar elementos novos no produto. Tais elementos podem ser citados abaixo de acordo com Oliveira (2013):
 
-• Código;
-• Plano de teste;
-• Conhecimento geral;
-• Especificações de requisitos e projetos.
+* Código;
+* Plano de teste;
+* Conhecimento geral;
+* Especificações de requisitos e projetos.
 
 ### Modelo em V
 
@@ -76,19 +76,19 @@ No modelo do processo unificado o software é desenvolvido de forma iterativa e 
 
 No modelo praxis o desenvolvimento do software é feito por forma orientada a objetos com processos unificados e fases formadas por iterações. Os fluxos são divididos nessas interações e de acordo com Oliveira (2013) as fases desse modelo são:
 
-• Concepção;
-• Elaboração;
-• Construção;
-• Transição.
+* Concepção;
+* Elaboração;
+* Construção;
+* Transição.
 
 De acordo com Oliveira (2013) os fluxos técnicos desse modelo são:
 
-• Requisitos;
-• Análise;
-• Desenho;
-• Implementação;
-• Testes;
-• Engenharia de sistemas.
+* Requisitos;
+* Análise;
+* Desenho;
+* Implementação;
+* Testes;
+* Engenharia de sistemas.
 
 De acordo com Oliveira (2013) os fluxos gerenciais desse modelo são:
 
