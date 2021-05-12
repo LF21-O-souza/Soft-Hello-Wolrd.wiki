@@ -92,9 +92,9 @@ De acordo com Oliveira (2013) os fluxos técnicos desse modelo são:
 
 De acordo com Oliveira (2013) os fluxos gerenciais desse modelo são:
 
-• Gestão de projetos;
-• Gestão de qualidade;
-• Engenharia de processos.
+* Gestão de projetos;
+* Gestão de qualidade;
+* Engenharia de processos.
 
 
 
