@@ -78,4 +78,5 @@ Mudanças nos requisitos ocorrem durante todo o processo de software, desde o le
 Para minimizar os problemas causados por essas mudanças é necessário gerenciar requisitos. O Processo de Gerencia de Requisitos envolve atividades que ajudam a equipe a identificar, controlar e rastrear requisitos e gerenciar mudanças de requisitos em qualquer momento ao longo do ciclo de vida do software.
 Portanto, os objetivos do processo são gerenciar alterações nos requisitos acordados, gerenciar relacionamentos entre requisitos, gerenciar dependências entre requisitos e outros documentos produzidos durante o processo de software
 
+<a href="https://github.com/Luysd2">Luis</a><br>
 <a href="https://github.com/thiagoam74">Thiago Miranda</a><br> 
