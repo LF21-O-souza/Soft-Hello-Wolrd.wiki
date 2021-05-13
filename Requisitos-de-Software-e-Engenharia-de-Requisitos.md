@@ -1,7 +1,9 @@
+![Introdução](https://arquivo.devmedia.com.br/marketing/img/artigo-engenharia-de-software-introducao-a-engenharia-de-requisitos-8034.png)
 # Oque é o Requisito de Software?
  Os requisitos de software são descrição dos recursos e funcionalidades do sistema alvo. Requisitos transmitir as expectativas dos usuários do produto de software. Os requisitos podem ser evidentes ou escondidas, conhecidas ou desconhecidas, esperado ou inesperado do cliente do ponto de vista.
 ### Especificação dos Requisitos Software 
- O SRS é um documento que foi criado pelo sistema analista depois que os requisitos são recolhidos a partir de várias partes interessadas. SRS define a forma como o software irá interagir com o hardware, interfaces externas, a velocidade de operação,manutenibilidade, velocidade de recuperação após falhas, segurança.                                   
+ O SRS é um documento que foi criado pelo sistema analista depois que os requisitos são recolhidos a partir de várias partes interessadas. SRS define a forma como o software irá interagir com o hardware, interfaces externas, a velocidade de operação,manutenibilidade, velocidade de recuperação após falhas, segurança.
+![SRS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.SqeYREzTDMVv0SW0CE5MggHaEa%26pid%3DApi&f=1)                                   
 ****SRS deve vir para cima com as seguintes características:****                                               
 * Os requisitos são expressos em linguagem natural.                                                                                                                                 
 * Requisitos técnicos são expressos em linguagem estruturada, que é usado dentro da organização.                                
@@ -17,8 +19,8 @@ Processo elicitação requisito pode ser representado usando o folloiwng diagram
 * As exigências provenientes das diversas partes interessadas. Para remover a ambigüidade e os conflitos, eles são discutidos para maior clareza e exatidão. Exigências irrealistas são comprometidos razoavelmente.
 * Documentação - todas as ocasiões formais e informais, funcionais e não-funcionais os requisitos estão documentados e disponibilizados para a fase seguinte.
 
-
 # Engenharia de Requisitos
+![engenharia](https://opencadd.com.br/wp-content/uploads/2018/07/Engenharia-de-Requisitos-Etapas.jpg)
  Requisitos são as bases para todo projeto, definindo o que as partes interessadas de um novo sistema necessitam e também o que o sistema deve fazer para satisfazer as suas necessidades. Os requisitos guiam as atividades do projeto e normalmente são expressos em linguagem natural para que todos possam obter o entendimento.
 Além dos requisitos definirem os problemas e soluções também devemos definir os riscos e prover soluções satisfatórias casos esses riscos venham a falhar. Dessa forma, os requisitos definem as bases para:
 * Planejamento do Projeto
@@ -39,6 +41,7 @@ Contribui para o primeiro e segundo problema.
 
 
 ## Os seis processos da Engenharia de Requisitos
+![seis](https://www.devmedia.com.br/imagens/engsoft/artigo6/image03.jpg)
 
 ### 1º Processo de Engenharia de Requisitos
 
