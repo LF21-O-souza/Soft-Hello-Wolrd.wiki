@@ -18,6 +18,7 @@ O modelo em cascata possui três problemas que devem levados em consideração e
 * O cliente precisa ter paciência, pois uma versão executável fica disponível quase no final do desenvolvimento do projeto. Os erros podem ser desastrosos se não forem detectados até a entrega desse executável.
 
 ### Modelo de Desenvolvimento Evolucionário
+![](https://arquivo.devmedia.com.br/artigos/Higor_Medeiros/processos_es/image002.gif)
 
 O modelo de desenvolvimento evolucionário representa o desenvolvimento do software desde o protótipo inicial. Neste modelo o cliente participa de todas as fases do desenvolvimento do software.
 
@@ -27,6 +28,7 @@ Esse modelo possui algumas vantagens de acordo com Oliveira (2013):
 * Neste modelo há uma melhor comunicação entre os desenvolvedores e usuários para melhor tratamento de erros;
 
 ### Modelo Espiral
+
 
 O modelo em espiral é um modelo que trabalha o tempo todo com riscos e dividi o projeto em outros menores. O movimento em espiral possui uma estrutura que dá base para se tentar chegar ao fim do projeto com todos, ou quase todos, os riscos eliminados.
 
