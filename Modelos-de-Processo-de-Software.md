@@ -50,7 +50,7 @@ O modelo incremental possui uma estrutura que permite que os documentos de uma f
 O modelo incremental é formado por ciclos que por sua vez são formados por fases de análise, projeto, implementação e teste. Nesse modelo os requisitos são divididos em grupos e esses são usados em cada clico. Nesse modelo pode notar que o objetivo é minimizar os riscos do projeto e maximizar a importância nos requisitos.
 
 ### Modelo RAD
-https://jkolb.com.br/wp-content/uploads/2013/12/rad.png
+![](https://engenhariasoftware.files.wordpress.com/2013/01/rad.png)
 
 RAD (Rapid Application Development) representa modelo de desenvolvimento rápido. O modelo de desenvolvimento rápido é usado em projetos que necessita de uma velocidade maior de desenvolvimento que o normal. Esse modelo é usado em projeto com prazos muito curtos para entrega.
 
@@ -72,8 +72,7 @@ O modelo de desenvolvimento orientado a reuso é usado no desenvolvimento de pro
 * Especificações de requisitos e projetos.
 
 ### Modelo em V
-https://image.slidesharecdn.com/modelov-170402233727/95/modelo-v-desenvolvimento-de-software-3-638.jpg?cb=1491176375
-
+![](https://anielacole.files.wordpress.com/2010/09/v.png)
 O modelo em v é comparado com o modelo em cascata, mas os testes desses modelos são diferentes. É durante a fase de análise, no modelo em V, que os testes são planejados e durante a execução da fase de implementação que esses teste são preparados, para que na fase de teste sejam executados.
 
 ### Modelo do Processo Unificado
