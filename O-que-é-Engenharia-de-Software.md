@@ -2,7 +2,7 @@
 
 <img src="http://3.bp.blogspot.com/-CSSmaLxOfi4/Ti7vOBBZkYI/AAAAAAAAAQU/pl3_6lrAYXM/s1600/project_sw.jpg" width="500px" height="500px"><br>
 
-<a href="http://cardoso083.blogspot.com/2011/07/engenharia-de-software.html"></a>
+<p><a href="http://cardoso083.blogspot.com/2011/07/engenharia-de-software.html"></a></p>
 
 <h2>Uma breve descrição</h2>
 
