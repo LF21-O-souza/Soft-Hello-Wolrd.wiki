@@ -47,6 +47,13 @@ Esse serviço pode ser utilizado quando há:
 * Queda da produtividade da operação;
 * Sinais de falha iminente;
 * Vibrações e ruídos diferentes do que as máquinas costumam fazer.</p>
+
+# Adaptativa
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FTales_Nogueira%2Fpublication%2F256706302%2Ffigure%2Ffig1%2FAS%3A392602089213983%401470615040545%2FFigura-1-Processo-de-manutencao-adaptativa-de-software-embarcado-apoiado-por-ferramentas_Q320.jpg&f=1&nofb=1">
+<p>Ocorre quando há aspectos do ambiente do
+sistema, hardware, sistema operacional ou outro software de apoio passa por
+algum tipo de mudança. Se isso acontecer, a aplicação terá de ser modificada
+para se adaptar às mudanças de ambiente.</p>
  
 # Preventiva
 <p>Manutenção preventiva - isso inclui as modificações e updations para evitar futuros problemas de software. Ele tem por objetivo atender os problemas, que não são significativas neste momento, mas pode causar problemas sérios no futuro. Através de visões do produto, definir onde e como realizar mudanças apropriadas.</p>
