@@ -54,22 +54,10 @@ Esse serviço pode ser utilizado quando há:
 sistema, hardware, sistema operacional ou outro software de apoio passa por
 algum tipo de mudança. Se isso acontecer, a aplicação terá de ser modificada
 para se adaptar às mudanças de ambiente. Manutenção adaptativa fornece as melhorias necessárias para acomodar mudanças no ambiente no qual um produto de software deve operar. Estas mudanças são as que devem ser feitas para manter-se em dia com o ambiente alterado. Por exemplo, o sistema operacional deve sofrer upgrade e algumas mudanças devem ser feitas para acomodar o novo sistema operacional.</p>
+
+<a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
  
 # Preventiva
 <p>Manutenção preventiva - isso inclui as modificações e updations para evitar futuros problemas de software. Ele tem por objetivo atender os problemas, que não são significativas neste momento, mas pode causar problemas sérios no futuro. Através de visões do produto, definir onde e como realizar mudanças apropriadas.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <a href="https://github.com/thiagoam74">Thiago Miranda</a><br> 
