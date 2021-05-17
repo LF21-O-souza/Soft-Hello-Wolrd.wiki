@@ -73,6 +73,7 @@ O modelo de desenvolvimento orientado a reuso é usado no desenvolvimento de pro
 
 ### Modelo em V
 ![](https://anielacole.files.wordpress.com/2010/09/v.png)
+
 O modelo em v é comparado com o modelo em cascata, mas os testes desses modelos são diferentes. É durante a fase de análise, no modelo em V, que os testes são planejados e durante a execução da fase de implementação que esses teste são preparados, para que na fase de teste sejam executados.
 
 ### Modelo do Processo Unificado
@@ -105,5 +106,6 @@ De acordo com Oliveira (2013) os fluxos gerenciais desse modelo são:
 * Gestão de qualidade;
 * Engenharia de processos.
 
+<a href="https://github.com/ThalissonDias">Thalisson Dias</a><br> 
 
 
