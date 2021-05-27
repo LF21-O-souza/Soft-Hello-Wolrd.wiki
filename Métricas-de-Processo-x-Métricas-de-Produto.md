@@ -1,3 +1,4 @@
+![Imagem](https://i2.wp.com/www.diegomacedo.com.br/wp-content/uploads/2012/08/TI.jpg?w=448&ssl=1)
 # Métricas de Processo x Métricas de Produto
 
 Métrica é um conjunto de medidas. Medição existe em qualquer processo de construção de qualquer coisa. A medição é realizada não apenas na Engenharia de Software. É fundamental para qualquer atividade, principalmente de engenharia. Seu propósito é avaliar alguma coisa. A partir dela, podemos ter o entendimento da eficácia de algumas situações, como do processo de software.
