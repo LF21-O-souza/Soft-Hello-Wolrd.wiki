@@ -48,6 +48,8 @@ Esse serviço pode ser utilizado quando há:
 * Sinais de falha iminente;
 * Vibrações e ruídos diferentes do que as máquinas costumam fazer.</p>
 
+<p> <a href="https://github.com/ricarrdoo">Ricardo</a> </p>
+
 # Adaptativa
 <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FTales_Nogueira%2Fpublication%2F256706302%2Ffigure%2Ffig1%2FAS%3A392602089213983%401470615040545%2FFigura-1-Processo-de-manutencao-adaptativa-de-software-embarcado-apoiado-por-ferramentas_Q320.jpg&f=1&nofb=1">
 <p>São basicamente alterações que recorrem adaptar meu software a uma nova realidade ou novo ambiente. Um exemplo simples, seriam as leis, definida pelo governo. Manutenções do tipo adaptativas referem-se a adequar o software ao seu ambiente externo. O exemplo apontado por Pfleeger (2001) ilustra bem essa categoria. Suponha um gerenciador de banco de dados, que faz parte um sistema maior de hardware e software. Em uma atualização do gerenciador, os programadores perceberam que as já existentes rotinas de acesso a disco precisavam agora de mais um parâmetro adicional. Essa manutenção corresponde a uma manutenção adaptativa, uma vez que teve por finalidade adequação do software ao seu ambiente e não a correção de um defeito.</p>
