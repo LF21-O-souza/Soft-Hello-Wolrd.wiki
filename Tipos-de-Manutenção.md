@@ -62,3 +62,10 @@ Esse serviço pode ser utilizado quando há:
 <p>Manutenção preventiva - isso inclui as modificações e updations para evitar futuros problemas de software. Ele tem por objetivo atender os problemas, que não são significativas neste momento, mas pode causar problemas sérios no futuro. Através de visões do produto, definir onde e como realizar mudanças apropriadas.</p>
 
 <a href="https://github.com/thiagoam74">Thiago Miranda</a><br> 
+
+# Perfectiva ou Evolutiva
+![](https://www.leandromtr.com/wp-content/uploads/2019/05/img-tipos-de-manutencao-de-software2.png)
+
+<p>São alterações que visam agregar novas funcionalidades e melhorias para os usuários que as solicitaram. Não se deve confundir esse tipo de manutenção com as entregas programadas de um processo de desenvolvimento interativo. A integração com outros sistemas também é considerada um tipo de evolução. Segundo [LIENTZ], a proporção do esforço de manutenção é de 20% para corretivas, 25% adaptativas, e para 50% evolutivas. Ex: Novas funcionalidades  quando o software se torna útil, os usuários solicitam melhorias além do escopo inicial.
+
+
