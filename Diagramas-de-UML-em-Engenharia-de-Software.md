@@ -1,3 +1,16 @@
+<h1>Diagrama de casos de uso</h1>
+
+<h2>Definição:</h2>
+
+<p>Esse diagrama documenta a funções do sistema para o lado do usuário, ou seja, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz. Este artefato é comumente derivado da especificação de requisitos, que por sua vez não faz parte da UML. Pode ser utilizado também para criar o documento de requisitos.</p>
+<p>O bendito é composto por 4 partes. Veja:</p>
+<ul>
+   Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema.
+   Ator: Usuário do sistema, ou melhor, um tipo de usuário.
+   Use Case: É uma tarefa ou uma funcionalidade realizada pelo ator (usuário)
+   Comunicação: é o que liga um ator com um caso de uso
+</ul>
+
 # Diagrama de objetos
 
 ## Definição: 
