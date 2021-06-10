@@ -63,6 +63,10 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 <p>*Expressar visualmente as necessidades específicas de um sistema e divulgar essas informações por toda a empresa.</p>
 <p>*Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.</p>
 <p>*Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.</p>
+<h1>Exemplos de Diagramas de Classes</h1>
+<p>Diagrama de classe para um sistema de gestão hoteleira</p>
+<p>Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um sistema de gestão hoteleira, incluindo informações de hóspedes, as responsabilidades dos funcionários e a ocupação dos quartos. O exemplo abaixo oferece uma visão geral útil do sistema de gestão hoteleira.</p>
+![diagrma](https://www.lucidchart.com/pt/documents/editNewOrRegister/d3ab2c31-8f2f-4ada-8f23-fb1654c0f0c9/0)
 
 # Diagrama de objetos
 
