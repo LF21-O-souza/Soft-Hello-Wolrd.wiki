@@ -56,12 +56,14 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 <h1>O que é um diagrama de classe em UML?</h1>
 <p>A Linguagem de modelagem unificada (UML) ajuda você a modelar sistemas de diversas maneiras. Um dos tipos mais populares na UML é o diagrama de classes. Bastante usado por engenheiros de software para documentar arquiteturas de software, os diagramas de classes são um tipo de diagrama da estrutura porque descrevem o que deve estar presente no sistema a ser modelado. Não importa seu nível de familiaridade com diagramas UML ou de classe, nosso software de UML online foi concebido para ser simples e fácil de usar.<?p>
 <h1>Os benefícios de diagramas de classes</h1>
-<p>Diagramas de classes oferecem uma série de benefícios para qualquer organização. Use diagramas de classes UML para:</p>
-*     Ilustrar modelos de dados para sistemas de informação, não importa quão simples ou complexo.
-*     Entender melhor a visão geral dos esquemas de uma aplicação.
-*     Expressar visualmente as necessidades específicas de um sistema e divulgar essas informações por toda a empresa.
-*     Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.
-*     Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.
+<p>Diagramas de classes oferecem uma série de benefícios para qualquer organização.</p> 
+<p>Use diagramas de classes UML para:</p>
+<p>*Ilustrar modelos de dados para sistemas de informação, não importa quão simples ou complexo.</p>
+<p>*Entender melhor a visão geral dos esquemas de uma aplicação.</p>
+<p>*Expressar visualmente as necessidades específicas de um sistema e divulgar essas informações por toda a empresa.</p>
+<p>*Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.</p>
+<p>*Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.</p>
+
 # Diagrama de objetos
 
 ## Definição: 
