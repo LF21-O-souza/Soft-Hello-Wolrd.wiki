@@ -14,6 +14,17 @@
 
 <img src="https://www.devmedia.com.br/imagens/articles/188247/UC1.png">
 
+<p>Podemos ver cada detalhe do diagrama. Para início, temos esses bonecos chamados de atores, eles representam alguém no sistema. Em seguida, há as setas, elas indicam a comunicação no sistema. E por fim, temos os casos de uso que são essas elipses com ações dentro.</p>
+
+<p>Além disso, vale ressaltar outros elementos, como o include, extends e generalização</p>
+
+<p>1- include: Quando o caso de uso A “inclui” o caso de uso B, significa que sempre que o caso de uso A for executado o caso de uso B também será executado. A direção do relacionamento é do caso de uso que está incluindo para o caso de uso incluído.</p>
+<p>2- extends: Quando o caso de uso B estende o caso de uso A, significa que quando o caso de uso A for executado o caso de uso B poderá (poderá – talvez não seja) ser executado também. A direção do relacionamento é do caso de uso extensor (aqui o caso de uso B) para o caso de uso estendido (aqui o caso de uso A).</p>
+<p>3- generalização: Quando o caso de uso B generaliza o caso de uso C isso significa que, além de fazer tudo que nele está especificado (ele = B), ele também executará tudo que está especificado no caso de uso C. Muitos profissionais falam que isso não deve ser compreendido como a herança da orientação a objetos, mas na minha opinião deve ser sim, apenas (em tempo de modelagem de caso de uso) estamos num nível de abstração diferente, mas o produto final desta modelagem será software codificado. A direção do relacionamento é sempre do generalizador (aqui o caso de uso B) para o generalizado (caso de uso C).</p>
+
+<img src="https://www.ateomomento.com.br/wp-content/uploads/2014/12/post-caso-de-uso-include-extend-generalization.png">
+
+<a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
 
 # Diagrama de objetos
 
