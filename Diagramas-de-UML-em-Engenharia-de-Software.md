@@ -1,3 +1,16 @@
+# O que é UML?
+
+Basicamente, **UML (Unified Modeling Language)** é uma linguagem de notação (um jeito de escrever, ilustrar, comunicar) para uso em projetos de sistemas. Esta linguagem é expressa através de diagramas. Cada diagrama é composto por elementos (formas gráficas usadas para os desenhos) que possuem relação entre si.
+Os diagramas da UML se dividem em dois grandes grupos: **diagramas estruturais** e **diagramas comportamentais**.
+
+1. **Diagramas estruturais** devem ser utilizados para especificar **detalhes da estrutura do sistema** (parte estática), por exemplo: classes, métodos, interfaces, namespaces, serviços, como componentes devem ser instalados, como deve ser a arquitetura do sistema etc.
+
+1. **Diagramas comportamentais** devem ser utilizados para especificar** detalhes do comportamento do sistema** (parte dinâmica), por exemplo: como as funcionalidades devem funcionar, como um processo de negócio deve ser tratado pelo sistema, como componentes estruturais trocam mensagens e como respondem às chamadas etc.
+
+UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o diagrama) um determinado conceito, utilizando uma linguagem que todos os envolvidos no projeto podem facilmente entender. Mas ajuda desde que utilizada na medida certa, ou seja, apenas quando realmente é necessário. O maior problema na produção de software, a maior dor, em qualquer país do mundo, chama-se **comunicação ruim**.
+
+![Imagem](https://st2.depositphotos.com/4352269/8679/v/600/depositphotos_86793450-stock-illustration-sequence-diagram-uml-unified-modeling.jpg)
+
 <h1>Diagrama de casos de uso</h1>
 
 <h2>Definição:</h2>
