@@ -98,6 +98,8 @@ Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 
 ![hhh](http://www.macoratti.net/net_uml6.gif)
 
+<a href="https://github.com/thiagoam74">Thiago Alves</a>
+
 # Diagrama de objetos
 
 ## Definição: 
