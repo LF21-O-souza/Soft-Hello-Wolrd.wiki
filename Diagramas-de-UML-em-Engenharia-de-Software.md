@@ -82,7 +82,7 @@ Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 <p>*Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.</p>
 <p>*Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.</p>
 <h1>Exemplos de Diagramas de Classes</h1>
-
+![](https://d3n817fwly711g.cloudfront.net/uploads/2018/08/Untitled-Document-7.png)
 
 # Diagrama de objetos
 
