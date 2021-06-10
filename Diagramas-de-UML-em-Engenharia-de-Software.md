@@ -82,6 +82,20 @@ Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 <p>*Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.</p>
 <p>*Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.</p>
 <h1>Exemplos de Diagramas de Classes</h1>
+<p>Diagrama de classes não surge do nada ele é consequência do prévio levantamento de requisitos , definição de casos de usos e classes. Como exemplo vamos supor que você tivesse que desenvolver um sistema para automatizar um consultório dentário. As etapas básicas envolvidas seriam:</p>
+
+<p>*Levantamento e análise de requisitos do sistema a ser desenvolvido. Entrevista com o dentista(s) e com as pessoas que trabalham no consultório.</p>
+
+<p>* Definição dos objetos do sistema :     Paciente , agenda , dentista , serviço , contrato , consulta , pagamento.</p>
+
+<p>*Definição dos atores do sistema : paciente, dentista , secretária.</p>
+
+<p>*Definição e detalhamento dos casos de uso: marcar consulta , confirmar consulta , cadastrar paciente , cadastrar serviços.</p>
+
+<p>*Definição das classes :  paciente , dentista , exame , agenda , serviço.</p>
+
+<p>*Definir os atributos e métodos das classes.</p>
+
 ![hhh](http://www.macoratti.net/net_uml6.gif)
 
 # Diagrama de objetos
