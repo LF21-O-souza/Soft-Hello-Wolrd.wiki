@@ -1,4 +1,4 @@
-# O que é UML?
+![hhh](http://www.macoratti.net/net_uml6.gif)# O que é UML?
 
 Basicamente, **UML (Unified Modeling Language)** é uma linguagem de notação (um jeito de escrever, ilustrar, comunicar) para uso em projetos de sistemas. Esta linguagem é expressa através de diagramas. Cada diagrama é composto por elementos (formas gráficas usadas para os desenhos) que possuem relação entre si.
 Os diagramas da UML se dividem em dois grandes grupos: **diagramas estruturais** e **diagramas comportamentais**.
