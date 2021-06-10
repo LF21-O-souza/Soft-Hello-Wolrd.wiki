@@ -51,6 +51,17 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 
 <a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
 
+<h1>Diagrama de Classes</h1>
+<p>Diagramas de classes estão entre os tipos mais úteis de diagramas UML pois mapeiam de forma clara a estrutura de um determinado sistema ao modelar suas classes, seus atributos, operações e relações entre objetos. Por meio do nosso software de criação de diagramas UML, criar estes tipos de diagramas não é tão assustador como pode parecer. Este guia lhe mostrará como entender, planejar e criar seus próprios diagramas de classes.</p>
+<h1>O que é um diagrama de classe em UML?</h1>
+<p>A Linguagem de modelagem unificada (UML) ajuda você a modelar sistemas de diversas maneiras. Um dos tipos mais populares na UML é o diagrama de classes. Bastante usado por engenheiros de software para documentar arquiteturas de software, os diagramas de classes são um tipo de diagrama da estrutura porque descrevem o que deve estar presente no sistema a ser modelado. Não importa seu nível de familiaridade com diagramas UML ou de classe, nosso software de UML online foi concebido para ser simples e fácil de usar.<?p>
+<h1>Os benefícios de diagramas de classes</h1>
+<p>Diagramas de classes oferecem uma série de benefícios para qualquer organização. Use diagramas de classes UML para:</p>
+*     Ilustrar modelos de dados para sistemas de informação, não importa quão simples ou complexo.
+*     Entender melhor a visão geral dos esquemas de uma aplicação.
+*     Expressar visualmente as necessidades específicas de um sistema e divulgar essas informações por toda a empresa.
+*     Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.
+*     Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.
 # Diagrama de objetos
 
 ## Definição: 
