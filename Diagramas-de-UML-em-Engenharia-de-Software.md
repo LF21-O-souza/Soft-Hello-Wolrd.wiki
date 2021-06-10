@@ -4,12 +4,16 @@
 
 <p>Esse diagrama documenta a funções do sistema para o lado do usuário, ou seja, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz. Este artefato é comumente derivado da especificação de requisitos, que por sua vez não faz parte da UML. Pode ser utilizado também para criar o documento de requisitos.</p>
 <p>O bendito é composto por 4 partes. Veja:</p>
-<ul>
-   Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema.
-   Ator: Usuário do sistema, ou melhor, um tipo de usuário.
-   Use Case: É uma tarefa ou uma funcionalidade realizada pelo ator (usuário)
-   Comunicação: é o que liga um ator com um caso de uso
-</ul>
+<p>1- Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema.</p>
+<p>2- Ator: Usuário do sistema, ou melhor, um tipo de usuário.</p>
+<p>3- Use Case: É uma tarefa ou uma funcionalidade realizada pelo ator (usuário)</p>
+<p>4- Comunicação: é o que liga um ator com um caso de uso<p>
+
+<p>Agora vamos ver um exemplo desse diagrama. Veja:</p>
+<p>“A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.</p>
+
+<img src="https://www.devmedia.com.br/imagens/articles/188247/UC1.png">
+
 
 # Diagrama de objetos
 
