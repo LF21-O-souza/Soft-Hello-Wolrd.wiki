@@ -1,4 +1,4 @@
-![hhh](http://www.macoratti.net/net_uml6.gif)# O que é UML?
+# O que é UML?
 
 Basicamente, **UML (Unified Modeling Language)** é uma linguagem de notação (um jeito de escrever, ilustrar, comunicar) para uso em projetos de sistemas. Esta linguagem é expressa através de diagramas. Cada diagrama é composto por elementos (formas gráficas usadas para os desenhos) que possuem relação entre si.
 Os diagramas da UML se dividem em dois grandes grupos: **diagramas estruturais** e **diagramas comportamentais**.
@@ -82,7 +82,7 @@ Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 <p>*Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.</p>
 <p>*Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.</p>
 <h1>Exemplos de Diagramas de Classes</h1>
-![](https://d3n817fwly711g.cloudfront.net/uploads/2018/08/Untitled-Document-7.png)
+![hhh](http://www.macoratti.net/net_uml6.gif)
 
 # Diagrama de objetos
 
