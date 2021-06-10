@@ -66,7 +66,7 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 <h1>Exemplos de Diagramas de Classes</h1>
 <p>Diagrama de classe para um sistema de gestão hoteleira</p>
 <p>Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um sistema de gestão hoteleira, incluindo informações de hóspedes, as responsabilidades dos funcionários e a ocupação dos quartos. O exemplo abaixo oferece uma visão geral útil do sistema de gestão hoteleira.</p>
-![diagrma](https://www.lucidchart.com/pt/documents/editNewOrRegister/d3ab2c31-8f2f-4ada-8f23-fb1654c0f0c9/0)
+![fff](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ateomomento.com.br%2Fuml-diagrama-de-classes%2F&psig=AOvVaw3pKw6A-AOTiGFICkjo66Bp&ust=1623451173591000&source=images&cd=vfe&ved=2ahUKEwi09a6FkY7xAhWVrpUCHcPLDC8QjRx6BAgAEAc)
 
 # Diagrama de objetos
 
