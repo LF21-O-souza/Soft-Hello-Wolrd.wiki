@@ -25,7 +25,7 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 
 # Exemplos Gerais
 
-Temos vários UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
+Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 
 <h1>Diagrama de Atividades</h1>
 
