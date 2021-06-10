@@ -11,6 +11,12 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 
 ![Imagem](https://st2.depositphotos.com/4352269/8679/v/600/depositphotos_86793450-stock-illustration-sequence-diagram-uml-unified-modeling.jpg)
 
+# Porque usar?
+
+Você já parou para pensar em como seria difícil desenvolver um sistema complexo, com dezenas de funcionalidades e requisitos, sem o apoio de uma documentação para guiar todo esse processo? Certamente, seria uma tarefa problemática e as chances de obter um resultado de baixa qualidade seriam altíssimas. Por isso, os diagramas UML são essenciais para evitar dois problemas comuns no desenvolvimento de software: os erros das fases de especificação do projeto e a comunicação entre as diferentes partes envolvidas, como gerentes, pessoas desenvolvedoras, analistas, Scrum Master e Product Owner, por exemplo. Com o uso desses diagramas, é possível obter uma visão clara e única do sistema, deixando todas as entidades envolvidas no projeto a par do que será desenvolvido e evitando erros de implementação. Afinal, trata-se de uma linguagem padrão, objetiva e eficiente que facilmente será entendida por toda a equipe.
+
+![](https://arquivo.devmedia.com.br/marketing/img/artigo-o-que-e-uml-e-diagramas-de-caso-de-uso-introducao-pratica-a-uml-23408.png)
+
 <h1>Diagrama de casos de uso</h1>
 
 <h2>Definição:</h2>
