@@ -23,6 +23,24 @@ UML ajuda muito a deixar o escopo claro, pois centraliza numa única visão (o d
 
 <a href="https://github.com/p3drodeveloper">Pedro Jardel</a>
 
+# Exemplos Gerais
+
+Temos vários UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
+
+<h1>Diagrama de Atividades</h1>
+
+![](https://www.ateomomento.com.br/wp-content/uploads/2016/10/uml-diagrama-atividades-exemplo.png)
+
+<h1>Diagrama de Sequência</h1>
+
+![](https://www.ateomomento.com.br/wp-content/uploads/2018/09/diagrama-sequencia-uml-design.png)
+
+<h1>Diagrama de Instalação/h1>
+
+![](https://www.ateomomento.com.br/wp-content/uploads/2018/10/diagrama-instalacao-uml-design.png)
+
+<a href="https://github.com/ricarrdoo">Ricardo Santos</a>
+
 <h1>Diagrama de casos de uso</h1>
 
 <h2>Definição:</h2>
