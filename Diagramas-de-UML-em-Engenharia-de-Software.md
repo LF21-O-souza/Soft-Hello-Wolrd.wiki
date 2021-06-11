@@ -132,5 +132,17 @@ Ligações são as linhas que conectam duas formas de um diagrama de objetos, um
 
 <a href="https://github.com/ThalissonDias">Thalisson Dias</a>
 
+<h1>Diagrama de Estado</h1>
+
+<p>UML prevê um diagrama específico para modelar os diversos estados de um objeto durante o seu ciclo de vida. Tal diagrama é chamado de diagrama de estados. Ele é muito utilizado na área de eletrônica digital assim como em linguagens formais. Foi importado pela UML por ser uma maneira eficiente e clara de se descrever todos os possíveis estados de um sistema assim como quais eventos levam a transição de um estado para outro.</p>
+<p>Um exemplo simples de um diagrama de estados. Neste exemplo, os possíveis estados de um objeto que representa a venda de itens quaisquer são apresentados assim como os eventos que levam a transição de um estado da venda para outro.</p>
+
+<img src="http://www.help.market.com.br/csharp/estado1.jpg">
+
+<p>Outro exemplo</p>
+
+<img src="http://www.help.market.com.br/csharp/estado2.jpg">
+
+<a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
 
 
