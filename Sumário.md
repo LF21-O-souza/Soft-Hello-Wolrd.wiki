@@ -6,4 +6,4 @@
 6. <a href="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/wiki/M%C3%A9tricas-de-Processo-x-M%C3%A9tricas-de-Produto">Métricas de Processo x Métricas de Produto</a>
 7. <a href="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/wiki/Diagramas-de-UML-em-Engenharia-de-Software">Diagramas de UML em Engenharia de Software</a>
 8. <a href="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/wiki/Sobre-o-projeto">Sistemas de Automação com Robôs em Imperatriz</a>
-9. <a href="">Diagramas do Projeto</a>
+9. <a href="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/wiki/Automa%C3%A7%C3%A3o-com-rob%C3%B4s">Diagramas do Projeto</a>
