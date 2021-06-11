@@ -35,7 +35,7 @@ Temos várias UML (Unified Modeling Language) e iremos mostrar alguns Exemplos.
 
 ![](https://www.ateomomento.com.br/wp-content/uploads/2018/09/diagrama-sequencia-uml-design.png)
 
-<h1>Diagrama de Instalação/h1>
+<h1>Diagrama de Instalação</h1>
 
 ![](https://www.ateomomento.com.br/wp-content/uploads/2018/10/diagrama-instalacao-uml-design.png)
 
