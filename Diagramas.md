@@ -24,11 +24,7 @@
 
 <h1>Atividade</h1>
 
-
-
-
-![](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1ZmRE5qHN8iTSQsmbzpWgtkstw6J_IR2X)
-
+<img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/diagramaatividade.jpg">
 
 <h1>Estado</h1>
 
