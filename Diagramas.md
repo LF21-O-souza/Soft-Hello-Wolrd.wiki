@@ -6,7 +6,7 @@
 
 <h1>Classe</h1>
 
-<p>Teste</p>
+<img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagramaclasse%20(2).jpg">
 
 <h1>Objeto</h1>
 
