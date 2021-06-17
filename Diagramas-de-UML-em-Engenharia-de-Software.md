@@ -146,3 +146,12 @@ Ligações são as linhas que conectam duas formas de um diagrama de objetos, um
 <a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
 
 
+<h1>Diagrama de Atividade</h1>
+
+![](https://www.ateomomento.com.br/wp-content/uploads/2016/10/uml-diagrama-atividades-exemplo.png)
+
+<p>Trata-se de um fluxo do sistema, onde um cliente após ser cadastrado sofre uma avaliação, e dependendo do resultado da avaliação (feita através do software) o fluxo pode tomar caminhos diferentes.
+
+Se todo o fluxo completar-se, antes de encerrar-se, o cliente vai para uma situação de “espera”, onde outro fluxo, por exemplo, tratará o envio de uma nova oferta ao cliente que passou em todas as etapas.</p>
+
+<a href="https://github.com/ricarrdoo">Ricardo Santos</a>
