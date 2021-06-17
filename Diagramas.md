@@ -32,4 +32,10 @@
 
 <h1>Estado</h1>
 
+![](https://lh3.googleusercontent.com/5qcR9lWBrnVnscTiyAuIu7XV8oomIqM4y3Cy5EPsHj_gjDg25nixMx2RX_YDd-xkHHZR0wbFUGuUDJ441e1hsHg8_J6nQtKnDMH4VxlKV-_8pNs1OqYTODny-sbC-dN0YQQ3HCQZ3d_QQb89ro0xT-lIYXhHtcHc1lwjtNFS884EbS1GamVwPZf7ZP_FtoIpW7C4ixWppsyP7dQkae7r-CZtjeSK2mODYtJdZ3QkAKUpZBVFkZfHeVvKTBIplCZFzutMU1UefyRCZQdliub9GUlhkTYDOFZNOaIeu-YGwMwSWEokPYzPjBo7qFgu-KbRyufGiWwKIyYAcyPFOJ6Yr-7mZcCZ51Ym3F4uI4bwEWecGZlEmmOAa4tuLZ0JbLaW_S9K2qvDQ1GleP1kx-1FzM7zTDlFhpqOiWbMSvIZfpFweEqRMSuyu7qwTFNVVGyozu5bPb2hvMgttJQemaG0OUu_yIr7G_1TqrPg_qfGv-XHXwdaf0t1dYaSZ4x7OsxIFAX364HeA5zL6ChyBQj4lQfzT9r9xnROYowXQtmaTNEO3p0nnkqS0KuWZO7zgeygzK_O9vdYUFNTsPz8vzXr8ylS5p7a6DisZfSqIeQdQ6ZjUQ2_mBH3wKxEnhCkZPKKZ26ntGJdSpCakQnbD8rmO_9I1_9QdKvllJoKYNebXXpZhyrz-GVIsvUdHAnGkDsctf0Ks9nC2Qlu7YgGfSJyZs-s=w914-h559-no?authuser=0)
+
+O diagrama de estado é uma representação do estado ou situação em que um objeto pode se encontrar no decorrer da execução de processos de um sistema. No diagrama acima podemos ver cada estado do robô (trash robot) na execução de seu propósito. 
+
+<a href="https://github.com/Luysd2">Luis Sousa</a>
+
 <p></p>
