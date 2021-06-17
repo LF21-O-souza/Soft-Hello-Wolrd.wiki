@@ -8,6 +8,8 @@
 
 <img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagramaclasse%20(2).jpg">
 
+<p>Temos a classe Robô que é o coração do diagrama de classe, também a classe Lixeiro, Caçamba e Lixo. A classe Robô com seus respectivos métodos que depende do lixeiro e das rodinhas para auxiliar na coleta do lixo, e em seguida temos a classe Lixo que tem o método de ocupar um espaço.</p>
+
 <h1>Objeto</h1>
 
 <p>Teste</p>
