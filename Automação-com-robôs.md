@@ -13,3 +13,5 @@
 <p>O objetivo da implementação do trash robot é automatizar a coleta do lixo da cidade de Imperatriz, principalmente os lixos orgânicos como no bairro do mercadinho, além disso, separar o lixo de maneira correta e da forma mais adequada possível e com o intuito de preservar as vias da cidade.</p>
 
 <a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
+
+<a href="https://github.com/thiagoam74">Thiago Miranda</a><br> 
