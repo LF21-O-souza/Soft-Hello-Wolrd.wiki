@@ -14,6 +14,8 @@
 
 <img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagramaclasse%204.jpg">
 
+<p>Temos o diagrama de objetos acima, ele tem relação com o diagrama de classe. Dessa forma, a diferença entre os dois, é que o diagrama de objetos é a instância do diagrama de classes, ou seja, eu crio os objetos a partir da classe. Como podemos notar, quase todos os objetos tem seus atributos instanciados.</p>
+
 <h1>Atividade</h1>
 
 <p>Teste</p>
