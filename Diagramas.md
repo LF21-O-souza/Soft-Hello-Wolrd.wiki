@@ -28,6 +28,8 @@
 
 <p>Acima temos o diagrama de atividade, nele é descrito as atividades mais importantes do sistema da coleta. O diagrama começa com uma bolinha cheia e já vai nas funções do sistema, como manipular o robô para usá-lo sua inteligência de caça ao lixo, daí ele procura a pilha de lixo e se não achar, continua a procura até encontrar. Após ele encontrar o lixo, ele simplesmente recolhe e volta para a caçamba até o lixeiro esvaziar o robô dentro e assim o fluxo termina.</p>
 
+<a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
+
 <h1>Estado</h1>
 
 <p></p>
