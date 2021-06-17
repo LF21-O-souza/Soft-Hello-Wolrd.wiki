@@ -1,6 +1,6 @@
 <h1>Casos de Uso</h1>
 
-<img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagrama2.jpeg?raw=true">
+<img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagrama%20de%20caso%20de%20uso.jpeg">
 
 <p>No diagrama acima, temos o lixeiro e o robô. Para a automatização ser feita, o lixeiro precisará colocar o robô para fazer o scaneamento do local, após essa busca, o robô deverá achar a pilha de lixo mais próxima a ele. Dessa forma, quando o robô achar, ele deve colocar o lixo em seu interior e levar até a caçamba de lixo, até que o lixeiro o pegue para esvaziar seu interior. Após todo esse procedimento, torna a repeti-lo até que acabe o serviço.</p>
 
