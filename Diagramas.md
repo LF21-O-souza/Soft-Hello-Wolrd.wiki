@@ -6,6 +6,8 @@
 
 <a href="https://github.com/LF21-O-souza">Luis Felipe Souza</a>
 
+<a href="https://github.com/thiagoam74">Thiago Miranda</a><br> 
+
 <h1>Classe</h1>
 
 <img src="https://github.com/LF21-O-souza/Soft-Hello-Wolrd/blob/main/Diagramaclasse%20.jpg">
