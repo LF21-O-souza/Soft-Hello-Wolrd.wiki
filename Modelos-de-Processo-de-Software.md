@@ -54,13 +54,6 @@ O modelo incremental é formado por ciclos que por sua vez são formados por fas
 
 RAD (Rapid Application Development) representa modelo de desenvolvimento rápido. O modelo de desenvolvimento rápido é usado em projetos que necessita de uma velocidade maior de desenvolvimento que o normal. Esse modelo é usado em projeto com prazos muito curtos para entrega.
 
-### Modelo Desenvolvimento Formal de Sistemas
-![](https://felipelirarocha.files.wordpress.com/2012/03/waterfall.png)
-
-O modelo de desenvolvimento formal de sistemas necessita que os clientes estejam mais preparados e que saibam quais os requisitos que desejam no projeto. Nesse modelo os engenheiros de software devem possuir pleno conhecimento dos requisitos de negócio para não errar nas etapas de desenvolvimento.
-
-Pelo fato de tanto os clientes quanto os engenheiros terem um bom conhecimento do projeto esse modelo é muito usado por ter clareza e precisão de especificação dos requisitos.
-
 ### Modelo de Desenvolvimento Orientado a Reuso
 ![](https://slideplayer.com.br/slide/2338531/8/images/21/Desenvolvimento+Orientado+a+Reuso.jpg)
 
@@ -70,41 +63,6 @@ O modelo de desenvolvimento orientado a reuso é usado no desenvolvimento de pro
 * Plano de teste;
 * Conhecimento geral;
 * Especificações de requisitos e projetos.
-
-### Modelo em V
-![](https://anielacole.files.wordpress.com/2010/09/v.png)
-
-O modelo em v é comparado com o modelo em cascata, mas os testes desses modelos são diferentes. É durante a fase de análise, no modelo em V, que os testes são planejados e durante a execução da fase de implementação que esses teste são preparados, para que na fase de teste sejam executados.
-
-### Modelo do Processo Unificado
-![](https://lh3.googleusercontent.com/proxy/im8DBd2dKJe4JYSClf-pe4hsCB50VmxIe0iHzjC_KbGtnVLv3-w-9DBhcAoWwqSh4wqhHNPH3zT76jXn4ZE7iKYL3gz3wLIdVRHP61rMOM5UEhwFx888dWCgH1h1KRkI)
-
-No modelo do processo unificado o software é desenvolvido de forma iterativa e utiliza em sua estrutura de desenvolvimento casos de uso. Os casos de uso servem para a aquisição dos requisitos que o usuário necessita para utilizar no software. Esse modelo é formado por cinco elementos principais: papéis, atividades, artefatos, fluxos de trabalho e disciplinas.
-
-### Modelo Praxis
-![](https://smcufmg.files.wordpress.com/2009/09/elementos-do-praxis.jpg?w=640)
-
-No modelo praxis o desenvolvimento do software é feito por forma orientada a objetos com processos unificados e fases formadas por iterações. Os fluxos são divididos nessas interações e de acordo com Oliveira (2013) as fases desse modelo são:
-
-* Concepção;
-* Elaboração;
-* Construção;
-* Transição.
-
-De acordo com Oliveira (2013) os fluxos técnicos desse modelo são:
-
-* Requisitos;
-* Análise;
-* Desenho;
-* Implementação;
-* Testes;
-* Engenharia de sistemas.
-
-De acordo com Oliveira (2013) os fluxos gerenciais desse modelo são:
-
-* Gestão de projetos;
-* Gestão de qualidade;
-* Engenharia de processos.
 
 <a href="https://github.com/ThalissonDias">Thalisson Dias</a><br> 
 
