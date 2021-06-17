@@ -52,4 +52,4 @@ Métricas do processo e do projeto de software são medidas quantitativas que pe
 
 Em alguns casos, as mesmas métricas de software podem ser usadas para determinar **indicadores de projeto** e de **processo** de software.
 
-<p> <a href="https://github.com/Luysd2">Luis Fernando</a> </p>
+<p> <a href="https://github.com/Luysd2">Luis Sousa</a> </p>
