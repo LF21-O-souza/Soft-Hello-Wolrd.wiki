@@ -1,6 +1,7 @@
 <h1>Definição:</h1>
 
 <img src="http://3.bp.blogspot.com/-CSSmaLxOfi4/Ti7vOBBZkYI/AAAAAAAAAQU/pl3_6lrAYXM/s1600/project_sw.jpg" width="500px" height="500px"><br>
+<a href="https://isosoftware.blogspot.com/2009/06/porque-gerenciar-requisitos-de-software.html">Fonte</a>
 
 <p><a href="http://cardoso083.blogspot.com/2011/07/engenharia-de-software.html"></a></p>
 
