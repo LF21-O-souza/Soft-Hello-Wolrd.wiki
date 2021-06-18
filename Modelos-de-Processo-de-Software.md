@@ -6,6 +6,7 @@ Modelos de processo de softwares é uma representação abstrata de um processo 
 
 ### Modelo em Cascata
 ![](https://anielacole.files.wordpress.com/2010/09/cascata2.png)
+<a href="http://modelocascata.blogspot.com/2010/05/as-diferentes-etapas-de-desenvolvimento.html">Fonte</a>
 
 O modelo em cascata foi o primeiro modelo publicado para o processo de desenvolvimento de software. O modelo em cascata representa o desenvolvimento gradual com uma sequência ordenada de passos que devem ser seguidos rigorosamente.
 
