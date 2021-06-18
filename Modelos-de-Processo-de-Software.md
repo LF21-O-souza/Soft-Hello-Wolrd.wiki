@@ -31,7 +31,7 @@ Esse modelo possui algumas vantagens de acordo com Oliveira (2013):
 
 ### Modelo Espiral
 ![](https://noisprograma.files.wordpress.com/2018/03/image003.gif?w=398&h=239)<br>
-<a href="https://www.devmedia.com.br/introducao-aos-processos-de-software-e-o-modelo-incremental-e-evolucionario/29839"></a>
+<a href="https://www.devmedia.com.br/introducao-aos-processos-de-software-e-o-modelo-incremental-e-evolucionario/29839">Fonte</a>
 
 O modelo em espiral é um modelo que trabalha o tempo todo com riscos e dividi o projeto em outros menores. O movimento em espiral possui uma estrutura que dá base para se tentar chegar ao fim do projeto com todos, ou quase todos, os riscos eliminados.
 
