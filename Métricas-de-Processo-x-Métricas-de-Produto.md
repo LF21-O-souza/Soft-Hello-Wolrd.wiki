@@ -21,11 +21,7 @@ Um engenheiro de software realiza medidas e desenvolve métricas de modo a obter
 
 **Exemplos**
 
-1. O que é medida, métrica e indicador?
-
-Vide acima.
-
-2. Defina duas medidas, uma métrica e um indicador para avaliar um carro.
+1. Defina duas medidas, uma métrica e um indicador para avaliar um carro.
 
 Medidas: potência, peso bruto;
 
@@ -33,7 +29,7 @@ Métrica: potência por peso bruto;
 
 Indicador: comparando-se a potência por peso bruto de dois carros, pode-se concluir qual é mais veloz.
 
-3. O que são métricas do processo? E do projeto? Qual a principal diferença entre elas?
+2. O que são métricas do processo? E do projeto? Qual a principal diferença entre elas?
 
 Métricas do processo e do projeto de software são medidas quantitativas que permitem ao pessoal de software ter idéia da eficácia do processo de software. Indicadores de projeto permitem à organização de engenharia de software ter idéia da eficácia de um determinado processo existente, enquanto os indicadores de processo tentam identificar problemas que atingem a produção de todos os projetos na empresa.
 
